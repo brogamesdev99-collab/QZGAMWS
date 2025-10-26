@@ -1,0 +1,2 @@
+# QZGAMWS
+QZGAMES
